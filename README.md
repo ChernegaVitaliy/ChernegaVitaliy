@@ -18,3 +18,7 @@ I'm Vitalii Cherneha, a developer who builds Telegram bots and automation tools 
   <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/git/git-original.svg" alt="Git" title="Git"></code>
   <code><img height="40" src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/telegram.svg" alt="Telegram" title="Telegram"></code>
 </p>
+
+### Contact
+
+Feel free to reach out via email at [vitaliicherneha4@gmail.com](mailto:vitaliicherneha4@gmail.com).
