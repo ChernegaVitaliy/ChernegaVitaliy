@@ -1,16 +1,20 @@
-## Hi there 👋
+## About me
 
-<!--
-**ChernegaVitaliy/ChernegaVitaliy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Vitalii Cherneha, a developer who builds Telegram bots and automation tools with Python and PHP.
 
-Here are some ideas to get you started:
+### Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [TeleSender](https://github.com/ChernegaVitaliy/TeleSender) — modular Telegram userbot with plugins, a task scheduler and a web interface
+- [support-bot](https://github.com/ChernegaVitaliy/support-bot) — lightweight PHP Telegram bot for handling user reports and admin tasks
+
+### Languages and Tools
+
+<p>
+  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/python/python-original.svg" alt="Python" title="Python"></code>
+  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/php/php-original.svg" alt="PHP" title="PHP"></code>
+  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/symfony/symfony-original.svg" alt="Symfony" title="Symfony"></code>
+  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/sqlite/sqlite-original.svg" alt="SQLite" title="SQLite"></code>
+  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/docker/docker-original.svg" alt="Docker" title="Docker"></code>
+  <code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/git/git-original.svg" alt="Git" title="Git"></code>
+  <code><img height="40" src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/telegram.svg" alt="Telegram" title="Telegram"></code>
+</p>
